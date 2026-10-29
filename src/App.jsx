@@ -47,7 +47,12 @@ const DEPARTMENTS = [
             icon: "🧾",
             label: "Boletas de Pago",
             wa: "https://wa.me/50237607915?text=Boletas%20de%20Pago",
-          },
+          },,
+          {
+            icon: "📑",
+            label: "ISR",
+            wa: "https://wa.me/50237607915?text=Informacion%20sobre%20Pago%20de%20Liquidaciones",
+          }
         ],
       },
     ],
