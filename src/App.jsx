@@ -160,8 +160,8 @@ const DEPARTMENTS = [
         topics: [
           {
             icon: "👕",
-            label: "Uniformes de Personal",
-            wa: "https://wa.me/50255142278?text=Uniformes%20de%20Personal",
+            label: "Solicitud de Uniformes",
+            wa: "https://wa.me/50255142278?text=Solicitud%20de%20Uniformes",
           },
           {
             icon: "🏖️",
